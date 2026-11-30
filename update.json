@@ -1,8 +1,8 @@
 {
     "latestVersionCode": 47,
     "latestVersionName": "2.4.9",
-    "downloadUrl": "https://github.com/myqf2580/baibaoxiang/releases/download/v2.4.9/baobaoxiang-2.4.9.apk",
-    "sha256": "d7df93aed776708d2abaae2ea7de1a5b63dd7374ae3ffe13ea0a187711a32acd",
+    "downloadUrl": "https://github.com/myqf2580/baibaoxiang/releases/latest/download/baibaoxiang-arm64-v8a-latest.apk",
+    "sha256": "65994adb508d1301aaf5349e23d41ccbeb95794b63f23868ccd8fc0bee5c9fe5",
     "forceUpdate": false,
-    "releaseNotes": "# 百宝箱 v2.4.9\r\n\r\n1. 版本更新改为**直连 GitHub**：检查更新直接读取仓库里的版本清单，安装包走 GitHub Release 直链，不再依赖单一服务器。\r\n2. 多源并行比对：App 同时请求 GitHub / 官方接口 / 静态清单，自动采用版本号最大的一个；任一源不通会自动回退，不影响检查更新。\r\n3. 更新弹窗现在会显示本次版本来自哪个更新源（GitHub 直连 / 官方服务器 / 静态清单）。\r\n4. 更新下载校验：安装包附带 SHA-256，校验更稳妥。\r\n\r\n> 本次为「直连 GitHub」通道首发版本。若你之前用的是旧版并收到更新提示，点更新即可。"
+    "releaseNotes": "1. 站内所有外链统一走内置浏览器，看完不用再跳回 App\n2. 在线功能改为聚合页：天气、热榜、翻译、菜谱、影视榜、世界时钟一处进入\n3. 新增菜谱推荐、影视榜、每日一词、世界时钟四个在线工具，工具总数增至 92 个\n4. 在线能力改为后台可控：开关、数据源、排序、最低版本都能在后台改，不用发版\n5. 词典支持输入联想；IP 归属地统一由 uapis 提供，可在后台换源"
 }
