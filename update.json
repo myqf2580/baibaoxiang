@@ -1,8 +1,1 @@
-{
-    "latestVersionCode": 10000,
-    "latestVersionName": "1.0.0",
-    "downloadUrl": "https://github.com/myqf2580/baibaoxiang/releases/download/v2.4.10/baobaoxiang-2.4.10.apk",
-    "sha256": "aa885ca0bf147c5f028395ec7f1226f4a9a9dbf748062f6b02f9bfb7e10919e9",
-    "forceUpdate": false,
-    "releaseNotes": "🆕新功能\r\n\r\n首页「数据备份」入口 +「最近使用」卡片 + 口语整句搜索推荐\r\n云同步（收藏并集/使用次数相加/冲突手选）\r\n5 个工具一键分享\r\n21 个联网工具标「联网」+ 断网提示条\r\n后台修改密码入库、撞库防护、拉取 Release 自动补 SHA-256/版本号\r\n\r\n🎨 界面\r\n\r\n分类标题按颜色区分、数字徽章改胶囊、分类间加分隔线、移除假「收起」\r\n\r\n🐛 修复\r\n\r\n会员中心 0.5 秒支付红条误闪、强制更新失效、后台空 SHA 导致更新失败、PDF 加水印 emoji 截断、下载流泄漏、非法日期静默滚、2027 节假日 5 处错误"
-}
+"{\n    \"latestVersionCode\": 10000,\n    \"latestVersionName\": \"1.0.0\",\n    \"downloadUrl\": \"https:\/\/github.com\/myqf2580\/baibaoxiang\/releases\/download\/v1.0.0\/baobaoxiang-1.0.0.apk\",\n    \"sha256\": \"90fc5b3d7655b302438087bdc3d72a72cd5602c8fdfa1c2c0ee93b648032c869\",\n    \"forceUpdate\": false,\n    \"releaseNotes\": \"🆕新功能\\r\\n\\r\\n首页「数据备份」入口 +「最近使用」卡片 + 口语整句搜索推荐\\r\\n云同步（收藏并集\/使用次数相加\/冲突手选）\\r\\n5 个工具一键分享\\r\\n21 个联网工具标「联网」+ 断网提示条\\r\\n后台修改密码入库、撞库防护、拉取 Release 自动补 SHA-256\/版本号\\r\\n\\r\\n🎨 界面\\r\\n\\r\\n分类标题按颜色区分、数字徽章改胶囊、分类间加分隔线、移除假「收起」\\r\\n\\r\\n🐛 修复\\r\\n\\r\\n会员中心 0.5 秒支付红条误闪、强制更新失效、后台空 SHA 导致更新失败、PDF 加水印 emoji 截断、下载流泄漏、非法日期静默滚、2027 节假日 5 处错误\"\n}"
