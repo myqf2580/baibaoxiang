@@ -1,1 +1,8 @@
-"{\n    \"latestVersionCode\": 10012,\n    \"latestVersionName\": \"1.0.12\",\n    \"downloadUrl\": \"https:\/\/github.com\/myqf2580\/baibaoxiang\/releases\/download\/v1.0.12\/baobaoxiang-1.0.12.apk\",\n    \"sha256\": \"23b89457b9106b844d79c063d011c7995db3f0ef11f0c0f03353353469ee9e59\",\n    \"forceUpdate\": false,\n    \"releaseNotes\": \"1. 后台更新日志与版本号改为自动同步：传完后端补丁就生效，不用再进后台手填\\r\\n2. 修复付费页权益显示不全：只露 4 条，其余点「查看全部权益」看完整对比\\r\\n3. 修复弹窗显示不全：正文过长时只在正文区滚动，标题和按钮始终可见\\r\\n4. 主题色升级：按色相自动校正明度，任意配色下文字对比度都达标\\r\\n5. 底部导航：选中实心、未选中线性，图标随主题色变化\\r\\n6. 清理冗余代码；修复同一个文件在不同页面显示体积不一致的问题\"\n}"
+{
+    "latestVersionCode": 10012,
+    "latestVersionName": "1.0.12",
+    "downloadUrl": "https://github.com/myqf2580/baibaoxiang/releases/download/v1.0.12/baobaoxiang-1.0.12.apk",
+    "sha256": "23b89457b9106b844d79c063d011c7995db3f0ef11f0c0f03353353469ee9e59",
+    "forceUpdate": false,
+    "releaseNotes": "1. 后台更新日志与版本号改为自动同步：传完后端补丁就生效，不用再进后台手填\r\n2. 修复付费页权益显示不全：只露 4 条，其余点「查看全部权益」看完整对比\r\n3. 修复弹窗显示不全：正文过长时只在正文区滚动，标题和按钮始终可见\r\n4. 主题色升级：按色相自动校正明度，任意配色下文字对比度都达标\r\n5. 底部导航：选中实心、未选中线性，图标随主题色变化\r\n6. 清理冗余代码；修复同一个文件在不同页面显示体积不一致的问题"
+}
