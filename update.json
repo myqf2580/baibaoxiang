@@ -1,1 +1,8 @@
-"{\n    \"latestVersionCode\": 10022,\n    \"latestVersionName\": \"1.0.22\",\n    \"downloadUrl\": \"https:\/\/github.com\/myqf2580\/baibaoxiang\/releases\/download\/v1.0.22\/baobaoxiang-1.0.22.apk\",\n    \"sha256\": \"ec413dd27ed580700a117d607f034d4b7d9fdc632f3bb840f65d7280db64b057\",\n    \"forceUpdate\": false,\n    \"releaseNotes\": \"1. 修复检查更新装回旧包：后台播种升版本时把下载地址复位到最新安装包并清空旧校验值\\r\\n2. 修复玻璃栏圆角外侧露出直角（顶栏\/底栏改直角裁切，内容层不再露三角）\\r\\n3. 玻璃降级不再静默：坐标未就绪或异常时记录限频日志，便于排查半透明但没模糊\\r\\n4. 清理无调用点的玻璃 API 与穿透死参数，去掉栏内容层多余的离屏缓冲，搜索页返回胶囊在玻璃下减淡\\r\\n5. 补齐玻璃守护测试 7 例，文档与测试基线对齐（1436）\"\n}"
+{
+    "latestVersionCode": 10022,
+    "latestVersionName": "1.0.22",
+    "downloadUrl": "https://github.com/myqf2580/baibaoxiang/releases/download/v1.0.22/baobaoxiang-1.0.22.apk",
+    "sha256": "ec413dd27ed580700a117d607f034d4b7d9fdc632f3bb840f65d7280db64b057",
+    "forceUpdate": false,
+    "releaseNotes": "1. 修复检查更新装回旧包：后台播种升版本时把下载地址复位到最新安装包并清空旧校验值\r\n2. 修复玻璃栏圆角外侧露出直角（顶栏/底栏改直角裁切，内容层不再露三角）\r\n3. 玻璃降级不再静默：坐标未就绪或异常时记录限频日志，便于排查半透明但没模糊\r\n4. 清理无调用点的玻璃 API 与穿透死参数，去掉栏内容层多余的离屏缓冲，搜索页返回胶囊在玻璃下减淡\r\n5. 补齐玻璃守护测试 7 例，文档与测试基线对齐（1436）"
+}
