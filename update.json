@@ -1,8 +1,10 @@
 {
-    "latestVersionCode": 10022,
-    "latestVersionName": "1.0.22",
-    "downloadUrl": "https://github.com/myqf2580/baibaoxiang/releases/download/v1.0.22/baobaoxiang-1.0.22.apk",
-    "sha256": "ec413dd27ed580700a117d607f034d4b7d9fdc632f3bb840f65d7280db64b057",
-    "forceUpdate": false,
-    "releaseNotes": "1. 修复检查更新装回旧包：后台播种升版本时把下载地址复位到最新安装包并清空旧校验值\r\n2. 修复玻璃栏圆角外侧露出直角（顶栏/底栏改直角裁切，内容层不再露三角）\r\n3. 玻璃降级不再静默：坐标未就绪或异常时记录限频日志，便于排查半透明但没模糊\r\n4. 清理无调用点的玻璃 API 与穿透死参数，去掉栏内容层多余的离屏缓冲，搜索页返回胶囊在玻璃下减淡\r\n5. 补齐玻璃守护测试 7 例，文档与测试基线对齐（1436）"
+  "latestVersionCode": 10023,
+  "latestVersionName": "1.0.23",
+  "downloadUrl": "https://github.com/myqf2580/baibaoxiang/releases/latest/download/baibaoxiang-arm64-v8a-latest.apk",
+  "releaseNotes": "# 百宝箱 v1.0.23\n\n## 玻璃收尾（上一版 1.0.22 之后的剩余项）\n- **设置页与工具页两套外壳收敛成一套**：设置页原来的 `SettingsScaffold` 把 `ToolScreen` 的玻璃逻辑（抓快照 / `glassBar` / `layerBackdrop` / 穿透内边距）整份抄了一遍，内层顶部基准是 `4.dp`、底部没有玻璃门控，而工具页是 `contentPadding` 基准 + 有门控 —— 同一意图两套数学，改一处另一处不跟。现在设置页直接委托 `ToolScaffold`。\n- **内容快照只录栏所在区段**：以前整页内容都录进离屏层（单页常驻约 12–15MB GPU），但栏只采样自己那一小条。现在栏上报自己的矩形（外扩 80dp），内容层下一帧只录这些矩形的并集（顶栏 + 底栏 = 上下两条带）；并集覆盖 ≥75% 或首帧没有上报时退回整页，不会出现空白栏。\n- **内嵌玻璃库的未使用 API 加标注**：`InverseLayerScope` / `CanvasBackdrop` / `CombinedBackdrop` / `EmptyBackdrop` / `InnerShadow` / `InnerShadowModifier` 是上游公开 API、本 App 零调用，只在文件顶部注明「本 App 未使用」，不删除（保持整库可替换）。\n\n## 修复\n- 设置页可点行右侧的箭头图标补回「装饰」标注，修复无障碍守护测试误报。\n\n## 守护\n- 新增 2 例测试：`settingsScaffoldDelegatesToToolScaffold`（守委托关系，防止有人把复制版又贴回来）、`snapshotRecordsOnlyTheBarStrip`（守局部录制的上报 / 并集 / 退回整页三条出口）。\n- 单测基线 1436 → 1438（release 实测 1438 / 0 失败 / skip 1）。\n\n## 验证\n- `:app:assembleRelease` EXIT=0\n- `verify/verify_apk.sh` PASS=28 WARN=1 FAIL=0\n- `verify/all_tests.sh --fast` PASS=18 FAIL=0\n- 真机（vivo，Android 16）：首页 / 我的 / 外观设置 / 放大镜 / 文字识别 / 分贝仪六个页面截图核对正常，logcat 无 FATAL、无玻璃降级日志\n- APK：14,323,946 字节，SHA-256 `721ee1521c4c6d0cee061ecf1a2028a885321e92c7b0b9526f9585c98eece6b8`",
+  "forceUpdate": false,
+  "updateTime": "2026-12-15 11:02:13",
+  "sha256": "721ee1521c4c6d0cee061ecf1a2028a885321e92c7b0b9526f9585c98eece6b8",
+  "channel": "github"
 }
