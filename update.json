@@ -6,9 +6,9 @@
     "https://bbx.myqf.asia/apk/baobaoxiang-arm64-v8a-latest.apk",
     "https://github.com/myqf2580/baibaoxiang/releases/latest/download/baibaoxiang-arm64-v8a-latest.apk"
   ],
-  "releaseNotes": "# 百宝箱 v1.0.27\n\n## 检查更新改弹窗 + 下载进度置顶\n\n### 点击就有反馈\n- **「检查更新」点下去立刻弹窗**：先弹窗显示「正在检查更新…」转圈，再发网络请求；不再出现点了没反应、要等几秒才弹的情况。\n- **关掉后不再突然弹出**：检查途中点「知道了」关闭，这次请求回来后不会又把弹窗顶出来。\n\n### 进度条固定在弹窗顶部\n- **下载进度不再跟着更新日志滚**：进度条、百分比、已下载大小、当前第几个下载源都放在弹窗顶部固定区（`AppDialog` 新增 `pinned` 槽位），更新日志再长也能一眼看到进度。\n- **失败原因也在顶部**：所有下载源都失败时，原因直接显示在弹窗顶部，并带「打开官网下载页」按钮。\n- **检查中 / 下载中 / 已完成三态**：按钮文案会随之变成「检查中…」「下载中…」「立即安装」；下载中不可关闭弹窗，完成或失败后给「稍后」/「重试」。\n\n## 测试与验证\n- 单测 1465 → **1467**（+2：`ApkMirrorTest` 新增「下载进度固定在弹窗顶部不随更新日志滚动」「点击检查更新立刻弹窗并显示检查中」）\n- `:app:testReleaseUnitTest` tests=1467 failures=0 errors=0 skipped=1\n- `:app:assembleRelease` EXIT=0；`verify_apk.sh` PASS=28 WARN=1 FAIL=0\n\n## 升级提示\n下载地址沿用 1.0.26 起的本站 `/apk/` 主通道（`https://bbx.myqf.asia/apk/baobaoxiang-arm64-v8a-latest.apk`），GitHub Release 与镜像备用。本版无前端/后端接口变更。",
+  "releaseNotes": "1. 检查更新点击后立即弹窗并显示检查中状态\n2. 下载进度条固定在弹窗顶部，不再随更新日志滚动\n3. 长更新日志也能直接看到下载进度与百分比\n4. 下载失败在弹窗内直接显示原因与重试入口\n5. 其它细节优化",
   "forceUpdate": false,
-  "updateTime": "2026-12-15 19:07:47",
-  "sha256": "ca2de6dde7807aa1a047a5f9fccc8bb0cc4a350c08435a9254014ae6f2daad99",
+  "updateTime": "2026-12-15 18:53:55",
+  "sha256": "94e5aad3c5cda0f2a384ed40d599b8a39d09469cbd11259e5f76e1371bc586e7",
   "channel": "github"
 }
