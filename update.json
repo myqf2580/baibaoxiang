@@ -9,6 +9,6 @@
   "releaseNotes": "1. 检查更新点击后立即弹窗并显示检查中状态\n2. 下载进度条固定在弹窗顶部，不再随更新日志滚动\n3. 长更新日志也能直接看到下载进度与百分比\n4. 下载失败在弹窗内直接显示原因与重试入口\n5. 其它细节优化",
   "forceUpdate": false,
   "updateTime": "2026-12-15 18:53:55",
-  "sha256": "94e5aad3c5cda0f2a384ed40d599b8a39d09469cbd11259e5f76e1371bc586e7",
+  "sha256": "ca2de6dde7807aa1a047a5f9fccc8bb0cc4a350c08435a9254014ae6f2daad99",
   "channel": "github"
 }
